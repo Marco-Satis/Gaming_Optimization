@@ -1,0 +1,26 @@
+﻿# Windows/Temp
+Thumbs.db
+Desktop.ini
+~$*
+*.tmp
+*.log
+
+# Build/Cache
+dist/
+build/
+.cache/
+node_modules/
+
+# Python/Venv
+.venv/
+__pycache__/
+
+# OS/IDE
+.DS_Store
+.vscode/
+.idea/
+
+# Archive
+*.zip
+*.7z
+*.rar
